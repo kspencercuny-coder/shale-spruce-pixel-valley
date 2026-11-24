@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-bg: #0a0a0b;
+  --color-background: #0a0a0b;
+  --color-foreground: #f4f4f5;
+  --color-card: #121214;
+  --color-secondary: #1a1a1e;
+  --color-muted: #1a1a1e;
+  --color-muted-foreground: #a1a1aa;
+  --color-border: color-mix(in oklab, #f4f4f5 12%, transparent);
+  --color-border-strong: color-mix(in oklab, #f4f4f5 22%, transparent);
+  --color-primary: #c8ccd4;
+  --color-primary-foreground: #0a0a0b;
+  --color-secondary-foreground: #f4f4f5;
+  --color-ring: #c8ccd4;
+  --color-live: #b45454;
+  --color-live-foreground: #f8eaea;
+  --color-ok: #7d9b86;
+  --color-warn: #c4b08a;
+  --color-danger: #c45c5c;
+  --color-danger-foreground: #f8eaea;
+  --color-overlay: color-mix(in oklab, #0a0a0b 72%, transparent);
+  --color-monitor: #0e0e10;
+  --color-vice: #12110f;
+  --color-tokyo: #0e1014;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius: 0.75rem;
+
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Sans", ui-monospace, Menlo, Consolas, monospace;
+
+  --tracking-display: -0.03em;
+
+  --shadow-monitor: 0 24px 48px -28px color-mix(in oklab, #000 80%, transparent);
+  --shadow-float: 0 24px 64px -24px color-mix(in oklab, #000 70%, transparent);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg);
+    color: var(--color-foreground);
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}

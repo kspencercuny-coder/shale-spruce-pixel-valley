@@ -1,0 +1,36 @@
+# Optional. Does not start your stream.
+# Opens a GitHub Issue every Friday as a prep nudge.
+name: Weekly stream prep
+
+on:
+  schedule:
+    - cron: "0 15 * * 5" # Friday 15:00 UTC ≈ 11:00 ET
+  workflow_dispatch:
+
+jobs:
+  prep-issue:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open prep issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = [
+              "## Friday prep",
+              "",
+              "- [ ] Duplicate sessions/SESSION-TEMPLATE.md for this weekend",
+              "- [ ] Pick one lane: Hype / Warm-up / Setup / Launch",
+              "- [ ] Write title with the formula in workflow/pre-stream.md",
+              "- [ ] Check clip queue in ops/streamer-ops.xlsx — post anything marked ready",
+              "- [ ] Confirm next stream day + time in overlay notes",
+              "",
+              "GTA VI lock: Thursday, Nov 19, 2026.",
+            ].join("\n");
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: "Stream prep — " + new Date().toISOString().slice(0, 10),
+              body,
+            });

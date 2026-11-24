@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Cut",
+      "hasCanvas": false,
+      "bodyTextLen": 180,
+      "bodyTextHash": "776c35cc53a13bab616cff9c389f7ace0ba6eee8e1696aa862b6a417f0bd4376",
+      "bodyTextPrefix": "Cut SCENE DIRECTOR DEMO PROGRAM VICE DESK STARTING SOON AUTOMATE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Cut",
+      "hasCanvas": false,
+      "bodyTextLen": 180,
+      "bodyTextHash": "776c35cc53a13bab616cff9c389f7ace0ba6eee8e1696aa862b6a417f0bd4376",
+      "bodyTextPrefix": "Cut SCENE DIRECTOR DEMO PROGRAM VICE DESK STARTING SOON AUTOMATE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
